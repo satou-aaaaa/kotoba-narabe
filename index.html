@@ -125,6 +125,10 @@ html.a11y-cvd .slots.win button{background:#D55E00;border-color:#8a3d00;color:#f
 html.a11y-cvd .slots button.f{border-width:3px}
 html.a11y-cvd .achs i{background:linear-gradient(90deg,#0072B2 var(--p),var(--line) var(--p))}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* 2026-12-22 最後の行に字が1つだけ残らない（孤立行）。ボタン・見出しは行をそろえ、文はなるべく避ける */
+button,summary,h1,h2,h3,a.main,a.sub{text-wrap:balance}
+p,li,small,span,div{text-wrap:pretty}
+.stats small{white-space:nowrap}
 </style>
 <!-- 引き継ぎコード（shared-workflows template/transfer.js の写し）。ゲームの script より前に置く -->
 <script src="transfer.js" data-game="kotoba-narabe" data-keys="kotoba-narabe-v1"></script>
